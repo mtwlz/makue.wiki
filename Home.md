@@ -1,4 +1,4 @@
-![image](src/assets/makue192.png)
+![Makue logo](https://github.com/mtwlz/makue/blob/main/src/assets/makue192.png?raw=true)
 
 # Makue
 Phonetically: **Mah-*koo*-ay**
